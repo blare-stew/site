@@ -6,7 +6,7 @@
     "deploy": "surge site blarestew.surge.sh"
   },
   "devDependencies": {
-    "serve": "^14.2.6",
+    "serve": "^14.2.8",
     "surge": "^0.58.1"
   }
 }
